@@ -1,0 +1,6 @@
+=== LAPORAN IRIGASI SIPADI ===
+Tanggal Export: 2026-01-18
+
+1. Pak Budi | Padi | Irigasi Sawah | 06:00 - 07:00 | 1 Jam | Sedang Berlangsung
+2. Sri | Cabai | Irigasi Sawah | 07:10 - 07:40 | 30 Menit | Menunggu
+3. Pak Agus | Jagung | Irigasi Tetes | 15:00 - 16:00 | 1 Jam | Menunggu
